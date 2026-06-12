@@ -1,0 +1,20 @@
+{
+  "trial": "trial_c_nbb",
+  "best_epoch": 38,
+  "best_val_mae": 0.11938965767621994,
+  "trend_accuracy": 0.8331071913161465,
+  "per_trait_mae": {
+    "confidence": 0.11012745648622513,
+    "anxiety": 0.14661990106105804,
+    "engagement": 0.06619438529014587,
+    "stability": 0.1266069859266281,
+    "composed": 0.14739955961704254
+  },
+  "best_hpo_params": {
+    "lr": 0.00013399521299701242,
+    "dropout": 0.4269043291077719
+  },
+  "final_epochs": 40,
+  "hpo_trials": 15,
+  "pretrained": "backbone: ResNet18 ImageNet (user-authorized exemption)"
+}

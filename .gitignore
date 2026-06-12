@@ -1,0 +1,24 @@
+# Environments
+.venv/
+.claude/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Datasets (download from Kaggle — see README)
+data/
+
+# Large training artifacts (reproduce with: python train_all.py)
+outputs/*.pth
+outputs/features_trial_a/
+outputs/features_trial_b/
+outputs/features_trial_c/
+outputs/probe_frames/
+outputs/*.log
+
+# Local test media (privacy — do not commit interview footage)
+*.mp4
+*.flv
+
+# Internal source documentation (kept local only)
+BASE.md

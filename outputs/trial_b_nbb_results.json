@@ -1,0 +1,19 @@
+{
+  "trial": "trial_b_nbb",
+  "best_epoch": 4,
+  "best_val_mae": 0.174749693274498,
+  "trend_accuracy": 0.9389416553595658,
+  "per_trait_mae": {
+    "confidence": 0.18053573369979858,
+    "anxiety": 0.20186345279216766,
+    "engagement": 0.09165441989898682,
+    "stability": 0.18126879632472992,
+    "composed": 0.21842606365680695
+  },
+  "best_hpo_params": {
+    "lr": 0.000974545185311257,
+    "dropout": 0.13081062473772911
+  },
+  "final_epochs": 40,
+  "hpo_trials": 15
+}

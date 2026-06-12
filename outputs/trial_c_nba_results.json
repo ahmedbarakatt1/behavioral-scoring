@@ -1,0 +1,39 @@
+{
+  "trial": "trial_c_nba",
+  "best_epoch": 30,
+  "best_val_mae": 0.0882447933157285,
+  "emotion_accuracy": 0.778804347826087,
+  "emotion_class_weights": [
+    1.3583799600601196,
+    6.057491302490234,
+    2.538573980331421,
+    0.3647840619087219,
+    0.880699098110199,
+    2.4671239852905273,
+    0.7028975486755371
+  ],
+  "per_trait_mae": {
+    "confidence": 0.08422575891017914,
+    "anxiety": 0.08687172830104828,
+    "engagement": 0.07548423111438751,
+    "stability": 0.09340060502290726,
+    "composed": 0.10916832834482193,
+    "interview": 0.08031810820102692
+  },
+  "fer2013_mae": {
+    "confidence": 0.15635454654693604,
+    "anxiety": 0.16753210127353668,
+    "engagement": 0.1252758949995041,
+    "stability": 0.1533917486667633,
+    "composed": 0.18630671501159668,
+    "interview": 0.14112882316112518,
+    "mean": 0.15499830494324365
+  },
+  "best_hpo_params": {
+    "lr": 0.0001,
+    "dropout": 0.3
+  },
+  "final_epochs": 30,
+  "hpo_trials": 0,
+  "pretrained": "ResNet18_Weights.IMAGENET1K_V1 (user-authorized exemption)"
+}
